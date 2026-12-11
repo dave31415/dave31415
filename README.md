@@ -19,6 +19,7 @@ I build AI and data systems that work in production, with a scientist's rigor ab
 | [wickedhot](https://github.com/dave31415/wickedhot) | One-hot encoding for ML pipelines |
 | [brunodb](https://github.com/dave31415/brunodb) | Lightweight, practical Python interface to SQLite |
 | [coffee](https://github.com/dave31415/coffee) | Agentic news briefing: feeds in, Claude-scored briefing out |
+| [theology](https://github.com/dave31415/theology) | Claude Code research library: cited answers from Reformed confessions, catechisms, systematic theologies and Bibles |
 | [inventory](https://github.com/dave31415/inventory) | Supply-chain optimization experiments |
 
 ### Writing
